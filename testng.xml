@@ -1,0 +1,22 @@
+
+    <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Suite" verbose="10" thread-count="5" >
+ <!-- parllel="tests" inside suite tag--> 
+     <listeners>
+                <listener class-name="api.utilities.ExtentReportManager" />
+    	</listeners>
+ 
+
+    <test name="RegressionTest1">
+        <parameter name="os" value="widows" />
+        <parameter name="browser" value="chrome" />
+        <classes>
+            <!-- <class name="testcases.TC001_AccountRegistrationTest"> -->
+            <class name="api.tests.UserTests">
+            </class>
+        </classes>
+    </test>
+        
+
+</suite>
